@@ -4,8 +4,8 @@
     "http": {
       "commandName": "Project",
       "dotnetRunMessages": true,
-      "launchBrowser": false,
-      "applicationUrl": "http://localhost:5255",
+      "launchBrowser": true,
+      "applicationUrl": "http://0.0.0.0:5000", //http://localhost:5255;http://0.0.0.0:5000
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
@@ -13,8 +13,8 @@
     "https": {
       "commandName": "Project",
       "dotnetRunMessages": true,
-      "launchBrowser": false,
-      "applicationUrl": "https://localhost:7116;http://localhost:5255",
+      "launchBrowser": true,
+      "applicationUrl": "https://0.0.0.0:5001;http://0.0.0.0:5000", //https://localhost:7116;http://localhost:5255;
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
